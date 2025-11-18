@@ -6,16 +6,16 @@ public class FrogSimulation {
         maxHops = numHops;
     }
     private int hopDistance(){
-        return (int) (Math.random() * 21) - 10;
+        return (int) (Math.random() * 21 - 10) ;
     }
     public boolean simulate(){
         int position = 0;
-        for (int i = 0; i < maxHops; i++){
+        for (int j = 0; j < maxHops; j++){
             position += hopDistance();
             if (position >= goalDistance){
                 return true;
             }
-            if (position < goalDistance){
+            if (position < 0){
                 return false;
             }
         }
